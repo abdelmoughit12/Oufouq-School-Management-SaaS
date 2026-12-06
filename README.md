@@ -236,9 +236,9 @@ docker compose down
 Developed as a two-person engineering project at **ENSIASD — National School of Artificial Intelligence and Data Sciences, Taroudant, Morocco**.
 
 - **Chaimaa El Khoudri** — Governance Lead, Co-design & Full-Stack Development
-- **Abdelmoughit Mouradi** — Co-design & Full-Stack Development
+- **Abdelmoughit Mouradi** — Co-design, Full-Stack Development & Software Quality Assurance (Testing)
 
-Initially developed to address the needs of the pilot school **Manahil Al Ilm**, the project was designed with a broader multi-tenant SaaS B2B vision.
+Initially developed to address the needs of the pilot school Manahil Al Ilm, the project was designed with a broader multi-tenant SaaS B2B vision.
 
 ---
 
